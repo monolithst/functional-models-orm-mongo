@@ -1,5 +1,5 @@
-import * as datastoreAdapter from './datastoreAdapter'
+import * as datastoreAdapter from './datastoreAdapter.js'
 
-export { getCollectionNameForModel } from './lib'
+export { getCollectionNameForModel } from './lib.js'
 
 export { datastoreAdapter }

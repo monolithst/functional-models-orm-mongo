@@ -20,7 +20,7 @@ import env from '../../.env-cucumber.json'
 import {
   getCollectionNameForModel,
   datastoreAdapter as mongoDatastore,
-} from '../../dist'
+} from '../../dist/index.js'
 
 const DB_NAME = 'functional-models-orm-mongo'
 const MODELS: Record<

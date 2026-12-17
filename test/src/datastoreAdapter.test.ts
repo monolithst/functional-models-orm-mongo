@@ -9,8 +9,9 @@ import {
   SortOrder,
   TextProperty,
 } from 'functional-models'
+import { describe, it } from 'mocha'
 import sinon from 'sinon'
-import { create as mongoDatastore } from '../../src/datastoreAdapter'
+import { create as mongoDatastore } from '../../src/datastoreAdapter.js'
 
 chai.use(asPromised)
 

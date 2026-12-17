@@ -5,11 +5,12 @@ import {
   PropertyType,
   queryBuilder,
 } from 'functional-models'
+import { describe, it } from 'mocha'
 import {
   formatForMongo,
   getCollectionNameForModel,
   toMongo,
-} from '../../src/lib'
+} from '../../src/lib.js'
 
 describe('/src/lib.ts', () => {
   describe('#formatForMongo()', () => {

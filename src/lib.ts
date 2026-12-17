@@ -12,8 +12,8 @@ import {
   threeitize,
   validateOrmSearch,
 } from 'functional-models'
-import kebabCase from 'lodash/kebabCase'
-import merge from 'lodash/merge'
+import kebabCase from 'lodash/kebabCase.js'
+import merge from 'lodash/merge.js'
 
 const _equalitySymbolToMongoSymbol = {
   [EqualitySymbol.eq]: '$eq',

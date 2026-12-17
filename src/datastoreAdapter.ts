@@ -6,14 +6,14 @@ import {
   OrmSearch,
   PrimaryKeyType,
 } from 'functional-models'
-import groupBy from 'lodash/groupBy'
-import merge from 'lodash/merge'
-import omit from 'lodash/omit'
+import groupBy from 'lodash/groupBy.js'
+import merge from 'lodash/merge.js'
+import omit from 'lodash/omit.js'
 import {
   getCollectionNameForModel as defaultCollectionName,
   formatForMongo,
   toMongo,
-} from './lib'
+} from './lib.js'
 
 type WithRequired<T, K extends keyof T> = T & { [P in K]-?: T[P] }
 
